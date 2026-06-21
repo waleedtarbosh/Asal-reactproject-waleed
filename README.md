@@ -22,8 +22,6 @@ Beyond its clean design, the application is built with a focus on component modu
 
 [![GitHub Pages](https://img.shields.io/badge/Deployed_on-GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)](https://waleedtarbosh.github.io/Asal-reactproject-waleed/)
 
-Experience the application live here: **[Asal Management Dashboard](https://waleedtarbosh.github.io/Asal-reactproject-waleed/)**
-
 ## 📸 Screenshots 🖼️
 
 <div align="center">
